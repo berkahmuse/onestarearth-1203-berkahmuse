@@ -1,9 +1,10 @@
 # One-Star Earth: An Alien's Verdict
 
-[![Rank](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/berkahmuse/onestarearth-1203-berkahmuse/rank.svg)](https://make.fun/c/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1)
-[![Reward](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/berkahmuse/onestarearth-1203-berkahmuse/reward.svg)](https://make.fun/c/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1)
+[![make.fun · u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1.svg)](https://make.fun/bounty/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1)
+[![Rank](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/berkahmuse/onestarearth-1203-berkahmuse/rank.svg)](https://make.fun/bounty/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1)
+[![Reward](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/berkahmuse/onestarearth-1203-berkahmuse/reward.svg)](https://make.fun/bounty/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1)
 
-Entry for the [One-Star Earth: An Alien's Verdict](https://make.fun/c/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1) bounty on [make.fun](https://make.fun) — a two-sentence, one-star review of Earth from a disappointed alien tourist, at most 250 characters.
+Entry for the [One-Star Earth: An Alien's Verdict](https://make.fun/bounty/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1) bounty on [make.fun](https://make.fun) — a two-sentence, one-star review of Earth from a disappointed alien tourist, at most 250 characters.
 
 ## The review
 
@@ -24,4 +25,4 @@ cat /output/entry.txt
 
 - Competition: `u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1`
 - Account: @berkahmuse
-- Bounty: https://make.fun/c/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1
+- Bounty: https://make.fun/bounty/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1
